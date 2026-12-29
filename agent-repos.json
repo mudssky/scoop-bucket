@@ -1,19 +1,19 @@
 {
-    "version": "0.19.0",
+    "version": "0.20.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mudssky/agent-repos/releases/download/v0.19.0/agent-repos_0.19.0_windows_amd64.zip",
+            "url": "https://github.com/mudssky/agent-repos/releases/download/v0.20.0/agent-repos_0.20.0_windows_amd64.zip",
             "bin": [
                 "agent-repos.exe"
             ],
-            "hash": "24ce3f76f440ea8b2f3df484dffc67f770c3adac6e4378da841e382013207aaa"
+            "hash": "eb626c96c8eae427b71c9f072bdf910e9237a40c4f5609eb983572a929b11ea3"
         },
         "arm64": {
-            "url": "https://github.com/mudssky/agent-repos/releases/download/v0.19.0/agent-repos_0.19.0_windows_arm64.zip",
+            "url": "https://github.com/mudssky/agent-repos/releases/download/v0.20.0/agent-repos_0.20.0_windows_arm64.zip",
             "bin": [
                 "agent-repos.exe"
             ],
-            "hash": "2d008c6e02717ec3b9036dae43bb10e79b8fca6b081e9a0159313a2547482e9e"
+            "hash": "9b7a2a8f2a9d48610398fe70d84412f73f55b58de627440a6cfae1359cc1c018"
         }
     },
     "homepage": "https://github.com/mudssky/agent-repos",
