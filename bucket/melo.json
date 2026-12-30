@@ -1,12 +1,12 @@
 {
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Personal Hi-Fi music daemon, CLI, TUI, Web UI and MCP server",
   "homepage": "https://github.com/mudssky/melo",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mudssky/melo/releases/download/v2.2.0/melo-v2.2.0-windows-amd64.zip",
-      "hash": "535b8ef3991f557621bab70e4d017a0df70c9d7ff15acaa0f162b4652105ec74"
+      "url": "https://github.com/mudssky/melo/releases/download/v2.3.0/melo-v2.3.0-windows-amd64.zip",
+      "hash": "d0a68df37b9d92aaf7ffef2b9a17565f387d88ce557e4fd62572907477ba41a3"
     }
   },
   "bin": [
