@@ -1,22 +1,22 @@
 {
-  "version": "0.7.21",
+  "version": "0.7.22",
   "description": "Standalone human-in-the-loop review desk & centralized Ask hub for multi-agent AI workflows",
   "homepage": "https://github.com/mudssky/askify",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mudssky/askify/releases/download/v0.7.21/askify_0.7.21_windows_amd64.zip",
+      "url": "https://github.com/mudssky/askify/releases/download/v0.7.22/askify_0.7.22_windows_amd64.zip",
       "bin": [
         "askify.exe"
       ],
-      "hash": "703336904adc809f044313c007aaf77a570e214d2403ebb509b1ff2a6988d6e9"
+      "hash": "2d36b528ffa56a6e2c661c57bde6c7adb6cd68996393e3b2068b91bf4c9565d2"
     },
     "arm64": {
-      "url": "https://github.com/mudssky/askify/releases/download/v0.7.21/askify_0.7.21_windows_arm64.zip",
+      "url": "https://github.com/mudssky/askify/releases/download/v0.7.22/askify_0.7.22_windows_arm64.zip",
       "bin": [
         "askify.exe"
       ],
-      "hash": "4d3efeaae9efbc48b95f434fa4560b7612224d75c8b99a3ec27b47427ee197bc"
+      "hash": "0c8da5616d114b055f1e917d4988cb0b94bd35007cfebeb7c84f34c52943848a"
     }
   },
   "checkver": {
